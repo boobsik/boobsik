@@ -1,4 +1,4 @@
-![banner](https://raw.githubusercontent.com/boobsik/boobsik/main/banner.svg)
+![banner](https://raw.githubusercontent.com/boobsik/boobsik/refs/heads/main/banner.svg)
 
 ## What I'm building
 
