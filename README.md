@@ -4,10 +4,10 @@
 
 ### Featured
 
-[![preview](https://raw.githubusercontent.com/boobsik/boobsik.github.io/refs/heads/main/preview.png)](https://boobsik.github.io/)
+[Portfolio site](https://boobsik.github.io/)
 
 ### Projects
 
-[![preview](https://raw.githubusercontent.com/boobsik/lite-stream-browser/main/preview.png)](https://github.com/boobsik/lite-stream-browser) [![preview](https://raw.githubusercontent.com/boobsik/yt-live-wallpaper/main/preview.png)](https://github.com/boobsik/yt-live-wallpaper)
+<a href="https://github.com/boobsik/lite-stream-browser"><img src="https://raw.githubusercontent.com/boobsik/lite-stream-browser/main/preview.png" alt="preview" width="48%"></a> <a href="https://github.com/boobsik/yt-live-wallpaper"><img src="https://raw.githubusercontent.com/boobsik/yt-live-wallpaper/main/preview.png" alt="preview" width="48%"></a>
 
 [Telegram](https://t.me/bbscry) · [GitHub](https://github.com/boobsik)
